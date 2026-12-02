@@ -1,1 +1,17 @@
-{"offset": 0, "owner": null, "ideas": {}, "lastWeekly": "", "notes": {}}
+{
+  "offset": 0,
+  "owner": null,
+  "ideas": {
+    "kabaddi": {
+      "status": "made"
+    },
+    "punjab-horsepower": {
+      "status": "made"
+    },
+    "gatka": {
+      "status": "made"
+    }
+  },
+  "lastWeekly": "",
+  "notes": {}
+}
