@@ -1,0 +1,59 @@
+ANAKH STUDIO — AUTO-REPLIES FOR INSTAGRAM (free, built into Meta)
+Set these up once, on a laptop: business.facebook.com → Inbox → Automations.
+Replace every ₹____ with your real price before saving.
+
+------------------------------------------------------------
+1) COMMENT TO MESSAGE  (someone comments "ORDER" → they get a DM)
+------------------------------------------------------------
+Keywords (they must match exactly, so add all five):
+ORDER, Order, order, PRICE, Price
+
+Message:
+Sat Sri Akal ji 🙏 Thanks for your interest in Anakh Studio!
+
+Oversized tee: ₹____
+Heavyweight hoodie: ₹____
+Sizes: S, M, L, XL, XXL (oversized fit, so take your usual size)
+
+To order, reply here with:
+1. Design name
+2. Size
+3. Your full name
+4. Phone number
+5. Full address with pincode
+
+Printed to order. Ships in about 2 days and reaches you in about a week.
+
+------------------------------------------------------------
+2) CUSTOM KEYWORDS  (someone DMs "order" or "price")
+------------------------------------------------------------
+Keywords: ORDER, Order, order, PRICE, Price
+Message: use the same message as number 1.
+
+------------------------------------------------------------
+3) INSTANT REPLY  (first DM from anyone)
+------------------------------------------------------------
+Thanks for messaging Anakh Studio! 🙏
+Reply ORDER to see prices and how to order. For anything else, we'll get back to you soon.
+
+------------------------------------------------------------
+4) FREQUENTLY ASKED QUESTIONS  (shows as tap-buttons in a new chat)
+------------------------------------------------------------
+Q: What's the price?
+A: Oversized tee ₹____, heavyweight hoodie ₹____. Reply ORDER to order.
+
+Q: What sizes do you have?
+A: S to XXL. It's an oversized fit, so take your usual size.
+
+Q: How long does delivery take?
+A: We print each piece to order. It ships in about 2 days and reaches you in about a week.
+
+Q: Do you ship outside India?
+A: Message us your country and we'll check the shipping cost for you.
+
+------------------------------------------------------------
+WHAT YOU DO WHEN AN ORDER COMES IN
+------------------------------------------------------------
+1. Check the payment.
+2. Copy the name, phone, address, design and size into a new order on Qikink.
+3. Qikink prints and ships it.
