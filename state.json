@@ -1,6 +1,6 @@
 {
-  "offset": 0,
-  "owner": null,
+  "offset": 668385138,
+  "owner": 5793864327,
   "ideas": {
     "kabaddi": {
       "status": "made"
@@ -10,8 +10,77 @@
     },
     "gatka": {
       "status": "made"
+    },
+    "sher-e-punjab": {
+      "status": "sent",
+      "msg": 8,
+      "sentAt": "2026-12-02T18:33:58.937580+05:30"
+    },
+    "gabru": {
+      "status": "sent",
+      "msg": 9,
+      "sentAt": "2026-12-02T18:33:59.630202+05:30"
+    },
+    "mitti": {
+      "status": "sent",
+      "msg": 10,
+      "sentAt": "2026-12-02T18:34:00.279878+05:30"
+    },
+    "pardes": {
+      "status": "new"
+    },
+    "sher": {
+      "status": "new"
+    },
+    "dhol": {
+      "status": "new"
+    },
+    "mutiyaar": {
+      "status": "new"
+    },
+    "pehlwan": {
+      "status": "new"
+    },
+    "pagg": {
+      "status": "new"
+    },
+    "trucker": {
+      "status": "new"
+    },
+    "bhangra": {
+      "status": "new"
+    },
+    "kanak": {
+      "status": "new"
+    },
+    "tanga": {
+      "status": "new"
+    },
+    "phulkari": {
+      "status": "new"
+    },
+    "tubewell": {
+      "status": "new"
+    },
+    "patang": {
+      "status": "new"
+    },
+    "haveli": {
+      "status": "new"
+    },
+    "charkha": {
+      "status": "new"
+    },
+    "fauji": {
+      "status": "new"
+    },
+    "hockey": {
+      "status": "new"
+    },
+    "pind": {
+      "status": "new"
     }
   },
-  "lastWeekly": "",
+  "lastWeekly": "2026-W49",
   "notes": {}
 }
