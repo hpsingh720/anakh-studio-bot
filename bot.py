@@ -5,12 +5,14 @@ Runs every few minutes on GitHub Actions. Each run it:
   1. reads new Telegram messages and button taps,
   2. sends this week's design ideas on Sunday,
   3. posts one due design to Instagram.
-Everything it remembers lives in data/state.json.
+Everything it remembers lives in state.json.
+All files sit at the top of the repo (no folders), except the workflow file.
 """
 import datetime as dt
 import json
 import os
 import pathlib
+import tempfile
 import time
 import traceback
 import urllib.error
@@ -21,7 +23,7 @@ import uuid
 import media
 
 ROOT = pathlib.Path(__file__).resolve().parent
-DATA = ROOT / 'data'
+DATA = ROOT  # brand.json, ideas.json, state.json live next to bot.py
 DESIGNS = ROOT / 'designs'
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
@@ -35,7 +37,9 @@ TOKEN = env('TELEGRAM_BOT_TOKEN')
 PASSWORD = env('BOT_PASSWORD')
 IG_USER = env('IG_USER_ID')
 IG_TOKEN = env('IG_ACCESS_TOKEN')
-IG_HOST = env('IG_API_HOST', 'graph.instagram.com')
+# Instagram-login tokens start with IGAA and use graph.instagram.com;
+# Facebook-login tokens start with EAA and use graph.facebook.com.
+IG_HOST = env('IG_API_HOST') or ('graph.facebook.com' if IG_TOKEN.startswith('EAA') else 'graph.instagram.com')
 IG_V = env('IG_API_VERSION', 'v25.0')
 REPO = env('GITHUB_REPOSITORY')
 BRANCH = env('GITHUB_REF_NAME', 'main')
@@ -196,7 +200,7 @@ class Bot:
         count = count or self.brand.get('ideasPerWeek', 3)
         fresh = [i for i in self.ideas if self.info(i['id'])['status'] == 'new']
         if not fresh:
-            self.say('The idea list is empty. Ask Claude to add more ideas to <code>data/ideas.json</code>.')
+            self.say('The idea list is empty. Ask Claude to add more ideas to <code>ideas.json</code>.')
             return 0
         batch = fresh[:count]
         self.say(f"<b>This week's designs ({len(batch)})</b>\n\nFor each one: paste the 2 prompts into the Gemini app, "
@@ -328,7 +332,7 @@ class Bot:
             self.say('No approved designs yet. Approve a few first, then send /reel.')
             return
         self.say('Making your reel… (about a minute)')
-        out = DATA / 'reel.mp4'
+        out = pathlib.Path(tempfile.gettempdir()) / 'anakh-reel.mp4'
         media.build_reel([ROOT / self.st['ideas'][id]['photo'] for _, id in reversed(done)], out)
         names = ', '.join(self.by_id[id]['name'] for _, id in reversed(done))
         tg('sendVideo', files={'video': ('anakh-reel.mp4', out.read_bytes(), 'video/mp4')},

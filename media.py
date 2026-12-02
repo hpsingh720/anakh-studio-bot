@@ -6,7 +6,7 @@ import tempfile
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
-FONTS = pathlib.Path(__file__).resolve().parent / 'assets' / 'fonts'
+FONTS = pathlib.Path(__file__).resolve().parent  # .ttf files sit next to this file
 W, H = 1080, 1350
 CREAM, INK, NIGHT = (236, 229, 216), (30, 26, 22), (19, 18, 16)
 

@@ -1,0 +1,307 @@
+[
+  {
+    "id": "sher-e-punjab",
+    "name": "Sher-e-Punjab",
+    "style": "etch",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. A powerful horse rearing up on its hind legs, mane and tail flying wildly, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in black ink on the back of an oversized heavyweight cream t-shirt with dropped shoulders, and under it the words \"Sher-e-Punjab\" in elegant deep-red calligraphic script. A young Sikh man with a neatly tied black turban and a beard wears it, photographed from behind, standing in front of a rough textured grey plaster wall, warm evening light. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Sher-e-Punjab.\n\nMaharaja Ranjit Singh loved horses so much that he once sent army after army to win just one.",
+    "tags": [
+      "SherEPunjab",
+      "PunjabHistory"
+    ]
+  },
+  {
+    "id": "gabru",
+    "name": "Gabru",
+    "style": "etch",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. Portrait bust of a proud young Sikh man with a neatly tied turban and a full flowing beard, strong jaw, looking slightly upward, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in off-white ink on the back of an oversized heavyweight black t-shirt with dropped shoulders, and under it the words \"GABRU\" in small, widely spaced serif capitals. A young Sikh man with a neatly tied black turban and a beard wears it, photographed from behind, standing on an old rooftop at dusk with the city skyline blurred behind. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Gabru.\n\nHeart of a lion, manners of a gentleman. Tag the gabru in your life.",
+    "tags": [
+      "Gabru",
+      "Sardar"
+    ]
+  },
+  {
+    "id": "mitti",
+    "name": "Mitti",
+    "style": "paint",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. Golden mustard fields in Punjab at dusk, a lone Sikh farmer in a white kurta walking along a narrow mud path, a single tree, soft teal sky, painted as an impressionist oil painting with thick visible brush strokes and warm golden light, shaped as a rectangular canvas whose rough painterly edges fade into white. White background around the painting, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in full colour as a rectangular painted block on the back of an oversized heavyweight white t-shirt with dropped shoulders, and under it the words \"MITTI\" in bold hand-painted red brush letters across the lower part of the painting. A young Sikh man with a neatly tied black turban and a beard wears it, photographed from behind, standing in front of a rough whitewashed wall, warm evening light. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Mitti.\n\nYou can leave the pind. The mitti comes with you.",
+    "tags": [
+      "Mitti",
+      "Pind"
+    ]
+  },
+  {
+    "id": "pardes",
+    "name": "Pardes",
+    "style": "pass",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork designed as a vintage airline boarding pass printed on cream paper with subtle wear. Large bold text: AMRITSAR (ATQ) → TORONTO (YYZ). Smaller fields: PASSENGER: PUNJABI · SEAT: WINDOW · CLASS: HOMESICK · BOARDING: FOREVER. A barcode on the right stub. Above the text, a small detailed ink etching of a jet plane flying over wheat fields and a village house. Black and deep red ink only. Sharp, correctly spelled typography. Tall vertical layout, plain white background outside the pass.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this boarding-pass artwork. Print it large on the back of an oversized heavyweight black t-shirt with dropped shoulders. A young Sikh man with a neatly tied black turban and a beard wears it with a backpack over one shoulder, photographed from behind, standing in a bright airport departure hall looking up at the departures board. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Pardes.\n\nFor everyone who left — and everyone they left behind. Amritsar to Toronto, one seat at a time.",
+    "tags": [
+      "Pardes",
+      "PunjabiAbroad"
+    ]
+  },
+  {
+    "id": "sher",
+    "name": "Sher",
+    "style": "etch",
+    "product": "Acid-wash hoodie",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. A majestic lion's head in three-quarter view, thick flowing mane, calm fierce eyes, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in off-white ink on the back of an oversized black acid-wash hoodie with dropped shoulders, and under it the words \"SHER\" in small, widely spaced serif capitals. A young Sikh man with a neatly tied black turban and a beard wears it, photographed from behind, standing in a narrow old-city street at night with warm shop lights blurred behind. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Sher.\n\nQuiet until it matters.",
+    "tags": [
+      "Sher",
+      "Lion"
+    ]
+  },
+  {
+    "id": "dhol",
+    "name": "Dhol",
+    "style": "brush",
+    "product": "Heavyweight hoodie",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. A dhol player mid-beat, sticks raised high, kurta and chadra flying, joyful energy, painted in bold Japanese sumi-e ink-brush style with expressive black brush strokes and ink splatters, lots of negative space. Pure white background, black ink only, no colour, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in black ink on the back of an oversized heavyweight bone-white hoodie with dropped shoulders, and under it the words \"DHOL\" in small red brush lettering. A young Sikh man with a neatly tied black turban and a beard wears it, photographed from behind, standing at an outdoor wedding at night with warm fairy lights blurred behind. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Dhol.\n\nYou heard it before you saw it.",
+    "tags": [
+      "Dhol",
+      "PunjabiWedding"
+    ]
+  },
+  {
+    "id": "mutiyaar",
+    "name": "Mutiyaar",
+    "style": "etch",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. Portrait of a young Punjabi woman with a long braid tied with a tasselled paranda and jhumka earrings, looking back over her shoulder, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in dark brown ink on the back of an oversized sand-beige acid-wash t-shirt with dropped shoulders, and under it the words \"Mutiyaar\" in elegant deep-red calligraphic script. A young Punjabi woman with a long braid tied with a red paranda wears it, photographed from behind, standing beside a mustard field at golden hour. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Mutiyaar.\n\nGrace with a spine of steel. For the Punjaban who runs the house and the room.",
+    "tags": [
+      "Mutiyaar",
+      "Punjaban"
+    ]
+  },
+  {
+    "id": "pehlwan",
+    "name": "Pehlwan",
+    "style": "etch",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. A desi wrestler (pehlwan) in a traditional akhara, muscular, in a low grappling stance, mud dust around his feet, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in dark brown ink on the back of an oversized heavyweight cream t-shirt with dropped shoulders, and under it the words \"PEHLWAN\" in small, widely spaced serif capitals. A young Sikh man with a dark navy turban and a beard wears it, photographed from behind, standing beside an old village akhara with a mud pit and trees, soft morning light. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Pehlwan.\n\nMitti on the body, discipline in the soul.",
+    "tags": [
+      "Pehlwan",
+      "Akhara"
+    ]
+  },
+  {
+    "id": "pagg",
+    "name": "Pagg",
+    "style": "etch",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. Close-up of two strong hands tying a turban, the cloth mid-fold, fine detail on the fabric, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in off-white ink on the back of an oversized heavyweight black t-shirt with dropped shoulders, and under it the words \"PAGG\" in small, widely spaced serif capitals. A young Sikh man with a crisp white turban and a beard wears it, photographed from behind, standing in front of an old weathered blue wooden door. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Pagg.\n\nEvery fold, a promise. Worn with pride, tied with patience.",
+    "tags": [
+      "Pagg",
+      "Sardar"
+    ]
+  },
+  {
+    "id": "trucker",
+    "name": "18 Wheels",
+    "style": "etch",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. A big semi truck on an open highway in front three-quarter view, a Sikh driver in a turban visible behind the windshield, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in off-white ink on the back of an oversized black acid-wash t-shirt with dropped shoulders, and under it the words \"18 WHEELS · ONE PIND\" in small, widely spaced serif capitals. A young Sikh man with a neatly tied black turban and a beard wears it, photographed from behind, standing in front of a parked semi truck at a highway truck stop at dusk. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "18 wheels. One pind.\n\nFor the Punjabi truckers holding up highways from California to Ontario.",
+    "tags": [
+      "PunjabiTruckers",
+      "Trucking"
+    ]
+  },
+  {
+    "id": "bhangra",
+    "name": "Bhangra",
+    "style": "brush",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. A bhangra dancer leaping high with one arm raised, turban tail and kurta flowing, painted in bold Japanese sumi-e ink-brush style with expressive black brush strokes and ink splatters, lots of negative space. Pure white background, black ink only, no colour, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in black ink on the back of an oversized heavyweight cream t-shirt with dropped shoulders, and under it the words \"BHANGRA\" in small red brush lettering. A young Sikh man with a maroon turban and a beard wears it, photographed from behind, standing in an open field at sunset with dust in the air. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Bhangra.\n\nBorn in the fields. Danced everywhere.",
+    "tags": [
+      "Bhangra"
+    ]
+  },
+  {
+    "id": "kanak",
+    "name": "Kanak",
+    "style": "paint",
+    "product": "Heavyweight hoodie",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. A wheat field turning gold before harvest, a farmer resting with a sickle, warm evening sky, painted as an impressionist oil painting with thick visible brush strokes and warm golden light, shaped as a rectangular canvas whose rough painterly edges fade into white. White background around the painting, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in full colour as a rectangular painted block on the back of an oversized heavyweight cream hoodie with dropped shoulders, and under it the words \"KANAK\" in small, widely spaced serif capitals. A young Sikh man with a dark navy turban and a beard wears it, photographed from behind, standing at the edge of a golden wheat field at sunset. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Kanak.\n\nSix months of work, one golden week. For every farmer's son.",
+    "tags": [
+      "Kanak",
+      "Harvest"
+    ]
+  },
+  {
+    "id": "tanga",
+    "name": "Tanga",
+    "style": "etch",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. A horse-drawn tanga cart with a turbaned driver on an old bazaar street, old shops behind, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in dark brown ink on the back of an oversized heavyweight cream t-shirt with dropped shoulders, and under it the words \"TANGA\" in small, widely spaced serif capitals. A young Sikh man with a maroon turban and a beard wears it, photographed from behind, standing in a narrow old bazaar lane with arched doorways. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Tanga.\n\nBefore autos, there was this — and a driver who knew every lane.",
+    "tags": [
+      "Tanga",
+      "OldPunjab"
+    ]
+  },
+  {
+    "id": "phulkari",
+    "name": "Phulkari",
+    "style": "etch",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. An old Punjabi grandmother's hands embroidering a phulkari with a needle, geometric flower patterns on the cloth, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in black ink on the back of an oversized heavyweight cream t-shirt with dropped shoulders, and under it the words \"PHULKARI\" in small, widely spaced serif capitals. A young Punjabi woman with a long braid tied with a red paranda and a phulkari dupatta over one shoulder wears it, photographed from behind, standing in a sunlit courtyard beside an old charpai. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Phulkari.\n\nEvery thread from your nani's hands.",
+    "tags": [
+      "Phulkari",
+      "PunjabiCraft"
+    ]
+  },
+  {
+    "id": "tubewell",
+    "name": "Tubewell",
+    "style": "etch",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. Village kids splashing in a gushing tubewell water tank in summer, a brick pump house behind, a buffalo nearby, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in dark brown ink on the back of an oversized heavyweight cream t-shirt with dropped shoulders, and under it the words \"TUBEWELL\" in small, widely spaced serif capitals. A young Sikh man with a dark navy turban and a beard wears it, photographed from behind, standing next to a village tubewell with water gushing out, bright summer light. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Tubewell.\n\nThe only swimming pool every Punjabi kid needed.",
+    "tags": [
+      "Tubewell",
+      "Pind"
+    ]
+  },
+  {
+    "id": "patang",
+    "name": "Patang",
+    "style": "brush",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. A paper kite soaring with its string trailing across the sky, birds around it, rooftops far below, painted in bold Japanese sumi-e ink-brush style with expressive black brush strokes and ink splatters, lots of negative space. Pure white background, black ink only, no colour, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in off-white ink on the back of an oversized black acid-wash t-shirt with dropped shoulders, and under it the words \"PATANG\" in small red brush lettering. A young Sikh man with a neatly tied black turban and a beard wears it, photographed from behind, standing on a rooftop at golden hour with kites in the sky. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Patang.\n\nRooftops, string and a sky full of rivals.",
+    "tags": [
+      "Patang",
+      "Basant"
+    ]
+  },
+  {
+    "id": "haveli",
+    "name": "Haveli",
+    "style": "tech",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. The grand carved wooden doorway and arches of an old Punjabi haveli, ornate brackets and jharokha windows, drawn as a highly detailed black ink technical engraving with fine cross-hatching, like a vintage patent illustration, with a few thin construction lines around it. Pure white background, black ink only, no colour, no numbers, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in black ink on the back of an oversized heavyweight cream t-shirt with dropped shoulders, and under it the words \"HAVELI\" in small, widely spaced serif capitals. A young Sikh man with a dark navy turban and a beard wears it, photographed from behind, standing in front of an old crumbling haveli with tall arched doors. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Haveli.\n\nThe old houses still stand. So do we.",
+    "tags": [
+      "Haveli",
+      "OldPunjab"
+    ]
+  },
+  {
+    "id": "charkha",
+    "name": "Charkha",
+    "style": "etch",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. An old Punjabi grandmother spinning thread on a wooden charkha in a village courtyard, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in dark brown ink on the back of an oversized sand-beige acid-wash t-shirt with dropped shoulders, and under it the words \"CHARKHA\" in small, widely spaced serif capitals. A young Punjabi woman with a long braid tied with a red paranda wears it, photographed from behind, standing in a mud-walled village courtyard in soft afternoon light. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Charkha.\n\nThread, patience and the songs that went with it.",
+    "tags": [
+      "Charkha",
+      "Nani"
+    ]
+  },
+  {
+    "id": "fauji",
+    "name": "Fauji",
+    "style": "etch",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. A First World War era Sikh soldier in a turban and greatcoat standing tall, rifle at his side, mist behind, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in black ink on the back of an oversized heavyweight olive t-shirt with dropped shoulders, and under it the words \"FAUJI\" in small, widely spaced serif capitals. A young Sikh man with a dark navy turban and a beard wears it, photographed from behind, standing in front of an old brick railway station wall. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Fauji.\n\nFor the Punjabis who stood on the front line, far from home.",
+    "tags": [
+      "Fauji",
+      "SikhSoldiers"
+    ]
+  },
+  {
+    "id": "hockey",
+    "name": "Hockey",
+    "style": "etch",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. A field hockey player mid-dribble, stick low, ball at his feet, vintage 1930s feel, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in black ink on the back of an oversized heavyweight cream t-shirt with dropped shoulders, and under it the words \"HOCKEY\" in small, widely spaced serif capitals. A young Sikh man with a maroon turban and a beard wears it, photographed from behind, standing on an old dusty school ground with goalposts behind. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Hockey.\n\nPlayed on every village ground. Dreamed on every one.",
+    "tags": [
+      "Hockey",
+      "PunjabSports"
+    ]
+  },
+  {
+    "id": "pind",
+    "name": "Pind",
+    "style": "etch",
+    "product": "Oversized tee",
+    "art_prompt": "Create an image: premium streetwear back-print artwork. A traditional Persian water wheel at a village well turned by two oxen, a peepal tree overhead, drawn as a highly detailed black ink etching with fine cross-hatching, like a 19th-century copperplate engraving. Pure white background, black ink only, no colour, no grey wash, no text, no letters, no border, no signature. Tall vertical composition, crisp clean detail suitable for printing large on the back of a t-shirt.",
+    "photo_prompt": "Now make a realistic lifestyle photo using exactly this artwork. Print it large in dark brown ink on the back of an oversized heavyweight cream t-shirt with dropped shoulders, and under it the words \"PIND\" in small, widely spaced serif capitals. A young Sikh man with a neatly tied black turban and a beard wears it, photographed from behind, standing on a dirt road in a village with a peepal tree and mud houses. Realistic iPhone photo, natural light, shallow depth of field, premium streetwear lookbook. Vertical 4:5.",
+    "caption": "Pind.\n\nAsk any Punjabi where they're from. Then ask where they're really from.",
+    "tags": [
+      "Pind",
+      "Village"
+    ]
+  },
+  {
+    "id": "kabaddi",
+    "name": "Kabaddi",
+    "style": "done",
+    "product": "",
+    "art_prompt": "",
+    "photo_prompt": "",
+    "caption": "",
+    "tags": [],
+    "made": true
+  },
+  {
+    "id": "punjab-horsepower",
+    "name": "Punjab Horsepower",
+    "style": "done",
+    "product": "",
+    "art_prompt": "",
+    "photo_prompt": "",
+    "caption": "",
+    "tags": [],
+    "made": true
+  },
+  {
+    "id": "gatka",
+    "name": "Gatka",
+    "style": "done",
+    "product": "",
+    "art_prompt": "",
+    "photo_prompt": "",
+    "caption": "",
+    "tags": [],
+    "made": true
+  }
+]
