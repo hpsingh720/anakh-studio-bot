@@ -1,5 +1,5 @@
 {
-  "offset": 668385181,
+  "offset": 668385182,
   "owner": 5793864327,
   "ideas": {
     "kabaddi": {
@@ -9,7 +9,7 @@
       "photo": "designs/kabaddi/photo.jpg"
     },
     "punjab-horsepower": {
-      "status": "ready",
+      "status": "skipped",
       "art": "designs/punjab-horsepower/art.jpg",
       "slide": "designs/punjab-horsepower/slide.jpg",
       "photo": "designs/punjab-horsepower/photo.jpg"
