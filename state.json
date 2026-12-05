@@ -1,5 +1,5 @@
 {
-  "offset": 668385138,
+  "offset": 668385144,
   "owner": 5793864327,
   "ideas": {
     "kabaddi": {
@@ -12,19 +12,28 @@
       "status": "made"
     },
     "sher-e-punjab": {
-      "status": "sent",
+      "status": "ready",
       "msg": 8,
-      "sentAt": "2026-12-02T18:33:58.937580+05:30"
+      "sentAt": "2026-12-02T18:33:58.937580+05:30",
+      "art": "designs/sher-e-punjab/art.jpg",
+      "slide": "designs/sher-e-punjab/slide.jpg",
+      "photo": "designs/sher-e-punjab/photo.jpg"
     },
     "gabru": {
-      "status": "sent",
+      "status": "ready",
       "msg": 9,
-      "sentAt": "2026-12-02T18:33:59.630202+05:30"
+      "sentAt": "2026-12-02T18:33:59.630202+05:30",
+      "art": "designs/gabru/art.jpg",
+      "slide": "designs/gabru/slide.jpg",
+      "photo": "designs/gabru/photo.jpg"
     },
     "mitti": {
-      "status": "sent",
+      "status": "ready",
       "msg": 10,
-      "sentAt": "2026-12-02T18:34:00.279878+05:30"
+      "sentAt": "2026-12-02T18:34:00.279878+05:30",
+      "art": "designs/mitti/art.jpg",
+      "slide": "designs/mitti/slide.jpg",
+      "photo": "designs/mitti/photo.jpg"
     },
     "pardes": {
       "status": "new"
