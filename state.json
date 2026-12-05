@@ -1,5 +1,5 @@
 {
-  "offset": 668385182,
+  "offset": 668385183,
   "owner": 5793864327,
   "ideas": {
     "kabaddi": {
@@ -15,12 +15,15 @@
       "photo": "designs/punjab-horsepower/photo.jpg"
     },
     "gatka": {
-      "status": "approved",
+      "status": "posted",
       "art": "designs/gatka/art.jpg",
       "slide": "designs/gatka/slide.jpg",
       "photo": "designs/gatka/photo.jpg",
-      "slot": "2026-12-06T19:30:00+05:30",
-      "approvedAt": "2026-12-06T02:01:05.615252+05:30"
+      "slot": "2026-12-06T02:15:48.457524+05:30",
+      "approvedAt": "2026-12-06T02:01:05.615252+05:30",
+      "mediaId": "17958156486346234",
+      "permalink": "https://www.instagram.com/p/DglK2AaDGgN/",
+      "postedAt": "2026-12-06T02:16:07.026416+05:30"
     },
     "sher-e-punjab": {
       "status": "approved",
@@ -29,7 +32,7 @@
       "art": "designs/sher-e-punjab/art.jpg",
       "slide": "designs/sher-e-punjab/slide.jpg",
       "photo": "designs/sher-e-punjab/photo.jpg",
-      "slot": "2026-12-08T19:30:00+05:30",
+      "slot": "2026-12-07T19:30:00+05:30",
       "approvedAt": "2026-12-06T01:47:13.916567+05:30"
     },
     "gabru": {
@@ -44,7 +47,7 @@
       "art": "designs/mitti/art.jpg",
       "slide": "designs/mitti/slide.jpg",
       "photo": "designs/mitti/photo.jpg",
-      "slot": "2026-12-10T19:30:00+05:30",
+      "slot": "2026-12-08T19:30:00+05:30",
       "approvedAt": "2026-12-06T01:47:21.563446+05:30"
     },
     "pardes": {
