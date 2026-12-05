@@ -398,20 +398,44 @@ class Bot:
             self.say('<b>Commands</b>\n/ideas — get new designs now\n/queue — see what\'s scheduled\n'
                      '/reel — make a reel from your latest designs\n\nNew ideas also arrive every Sunday morning.')
 
-    def make_reel(self):
+    def reel_picks(self):
+        """The latest 4 approved or posted designs, oldest first."""
         done = sorted(((v.get('approvedAt', ''), id) for id, v in self.st['ideas'].items()
                        if v.get('status') in ('approved', 'posted') and v.get('photo')), reverse=True)[:4]
-        if not done:
+        return [id for _, id in reversed(done)]
+
+    def make_reel(self, auto=False):
+        picks = self.reel_picks()
+        if not picks:
             self.say('No approved designs yet. Approve a few first, then send /reel.')
             return
-        self.say('Making your reel… (about a minute)')
+        if not auto:
+            self.say('Making your reel… (about a minute)')
         out = pathlib.Path(tempfile.gettempdir()) / 'anakh-reel.mp4'
-        media.build_reel([ROOT / self.st['ideas'][id]['photo'] for _, id in reversed(done)], out)
-        names = ', '.join(self.by_id[id]['name'] for _, id in reversed(done))
+        media.build_reel([ROOT / self.st['ideas'][id]['photo'] for id in picks], out)
+        names = ', '.join(self.by_id[id]['name'] for id in picks)
+        head = "🎬 Today's reel" if auto else 'Reel'
         tg('sendVideo', files={'video': ('anakh-reel.mp4', out.read_bytes(), 'video/mp4')},
            chat_id=self.st['owner'], supports_streaming=True,
-           caption=f'Reel: {names}.\nSave it, add a trending song in Instagram, and post.')
+           caption=f'{head}: {names}.\nSave it, add a trending song in Instagram, and post it as a Reel.')
         out.unlink(missing_ok=True)
+        self.st['lastReelSet'] = picks
+
+    def auto_reel(self):
+        """On reel days (Wed and Sun) in the evening, send a ready reel. You only add a song and post."""
+        t = now()
+        days = [DAYS.index(d) for d in self.brand.get('reelDays', [])]
+        if not self.st['owner'] or t.weekday() not in days:
+            return
+        hh, mm = map(int, self.brand.get('reelTime', '18:00').split(':'))
+        today = t.date().isoformat()
+        if (t.hour, t.minute) < (hh, mm) or self.st.get('lastReel') == today:
+            return
+        self.st['lastReel'] = today
+        picks = self.reel_picks()
+        if len(picks) < 2 or picks == self.st.get('lastReelSet'):
+            return  # not enough designs yet, or nothing new since the last reel
+        self.make_reel(auto=True)
 
     # ---- updates loop
     def handle_updates(self, wait=0):
@@ -548,6 +572,7 @@ class Bot:
                     self.safely(self.import_launch)
                     self.safely(self.weekly)
                     self.safely(self.post_due)
+                    self.safely(self.auto_reel)
                 save('state.json', self.st)
                 self.safely(git_save)
                 rounds += 1

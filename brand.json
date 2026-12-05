@@ -3,6 +3,8 @@
   "postDays": ["Tue", "Thu", "Sat"],
   "postTime": "19:30",
   "dailyUntil": "2026-12-20",
+  "reelDays": ["Wed", "Sun"],
+  "reelTime": "18:00",
   "ideasPerWeek": 3,
   "orderKeyword": "ORDER",
   "aiLabel": true,
