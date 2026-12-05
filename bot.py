@@ -331,6 +331,31 @@ class Bot:
             art.unlink()
             photo.unlink()
 
+    def move_up(self):
+        """During launch, close gaps: approved posts move to the earliest free days (never later)."""
+        if not self.launching():
+            return
+        q = sorted((v['slot'], id) for id, v in self.st['ideas'].items() if v.get('status') == 'approved' and v.get('slot'))
+        if not q:
+            return
+        posted_days = {v['postedAt'][:10] for v in self.st['ideas'].values() if v.get('status') == 'posted' and v.get('postedAt')}
+        hh, mm = map(int, self.brand.get('postTime', '19:30').split(':'))
+        t0, free = now(), []
+        for add in range(0, 60):
+            day = (t0 + dt.timedelta(days=add)).date()
+            slot = dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=IST)
+            if slot > t0 + dt.timedelta(minutes=10) and day.isoformat() not in posted_days:
+                free.append(slot.isoformat())
+            if len(free) == len(q):
+                break
+        moved = []
+        for (old, id), new in zip(q, free):
+            if new < old and (dt.datetime.fromisoformat(new) <= dt.datetime.fromisoformat(self.brand.get('dailyUntil') + 'T23:59:59+05:30')):
+                self.info(id)['slot'] = new
+                moved.append(f"• {esc(self.by_id[id]['name'])} — {nice_time(new)}")
+        if moved:
+            self.say('📅 <b>Moved up</b> (one post a day during launch):\n' + '\n'.join(moved))
+
     def launching(self):
         """True during the launch weeks, when the page posts every day."""
         until = self.brand.get('dailyUntil', '')
@@ -394,8 +419,19 @@ class Bot:
             self.say('<b>Coming up</b>\n' + '\n'.join(lines))
         elif cmd == '/reel':
             self.make_reel()
+        elif cmd == '/now':
+            q = sorted((v['slot'], id) for id, v in self.st['ideas'].items() if v.get('status') == 'approved')
+            if not q:
+                self.say('Nothing is waiting to post. Tap Yes on a design first.')
+                return
+            id = q[0][1]
+            self.info(id)['slot'] = now().isoformat()
+            self.say(f"🚀 Posting <b>{esc(self.by_id[id]['name'])}</b> now…")
+            git_save()  # make sure its images are on GitHub first
+            self.post_due()
         else:
             self.say('<b>Commands</b>\n/ideas — get new designs now\n/queue — see what\'s scheduled\n'
+                     '/now — post the next design right now\n'
                      '/reel — make a reel from your latest designs\n\nNew ideas also arrive every Sunday morning.')
 
     def reel_picks(self):
@@ -572,6 +608,7 @@ class Bot:
                     self.safely(self.import_launch)
                     self.safely(self.weekly)
                     self.safely(self.post_due)
+                    self.safely(self.move_up)
                     self.safely(self.auto_reel)
                 save('state.json', self.st)
                 self.safely(git_save)
