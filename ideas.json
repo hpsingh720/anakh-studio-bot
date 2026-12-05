@@ -275,33 +275,45 @@
     "id": "kabaddi",
     "name": "Kabaddi",
     "style": "done",
-    "product": "",
+    "product": "Acid-wash oversized tee",
     "art_prompt": "",
     "photo_prompt": "",
-    "caption": "",
-    "tags": [],
+    "caption": "Kabaddi.\n\nBorn in the dust of Punjab's villages. One breath. One raid. No fear.",
+    "tags": [
+      "Kabaddi",
+      "PunjabKabaddi",
+      "Pind"
+    ],
     "made": true
   },
   {
     "id": "punjab-horsepower",
     "name": "Punjab Horsepower",
     "style": "done",
-    "product": "",
+    "product": "Oversized tee",
     "art_prompt": "",
     "photo_prompt": "",
-    "caption": "",
-    "tags": [],
+    "caption": "Punjab Horsepower.\n\nFor everyone who drove a tractor before they drove a car.",
+    "tags": [
+      "PunjabHorsepower",
+      "Tractor",
+      "Pind"
+    ],
     "made": true
   },
   {
     "id": "gatka",
     "name": "Gatka",
     "style": "done",
-    "product": "",
+    "product": "Heavyweight hoodie",
     "art_prompt": "",
     "photo_prompt": "",
-    "caption": "",
-    "tags": [],
+    "caption": "Gatka.\n\nDiscipline in motion. The martial art of the Sikhs, in ink.",
+    "tags": [
+      "Gatka",
+      "SikhHeritage",
+      "Hoodie"
+    ],
     "made": true
   }
 ]

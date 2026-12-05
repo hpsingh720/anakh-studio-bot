@@ -223,11 +223,13 @@ class Bot:
     def next_slot(self):
         taken = {v['slot'] for v in self.st['ideas'].values() if v.get('status') == 'approved' and v.get('slot')}
         days = [DAYS.index(d) for d in self.brand.get('postDays', ['Tue', 'Thu', 'Sat'])]
+        until = self.brand.get('dailyUntil', '')
         hh, mm = map(int, self.brand.get('postTime', '19:30').split(':'))
         t0 = now()
         for add in range(0, 60):
             day = (t0 + dt.timedelta(days=add)).date()
-            if day.weekday() not in days:
+            daily = bool(until) and day.isoformat() <= until
+            if day.weekday() not in days and not daily:
                 continue
             slot = dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=IST)
             if slot <= t0 + dt.timedelta(minutes=10) or slot.isoformat() in taken:
@@ -292,6 +294,15 @@ class Bot:
             kind = 'art' if media.is_artwork(im) else 'photo'
             if st.get(kind) and not st.get('photo' if kind == 'art' else 'art'):
                 kind = 'photo' if kind == 'art' else 'art'
+        self.store(id, im, kind)
+        if st.get('art') and st.get('photo'):
+            self.preview(id)
+        else:
+            missing = 'photo (the model wearing it)' if st.get('art') else 'artwork (white background)'
+            self.say(f"Got the {'artwork' if kind == 'art' else 'photo'} for <b>{esc(idea['name'])}</b>. Now send the {missing}.")
+
+    def store(self, id, im, kind):
+        idea, st = self.by_id[id], self.info(id)
         folder = DESIGNS / id
         if kind == 'art':
             media.to_jpeg(im, folder / 'art.jpg', quality=95)
@@ -302,11 +313,28 @@ class Bot:
         else:
             media.to_jpeg(im, folder / 'photo.jpg', size=(1080, 1350), quality=92)
             st['photo'] = f'designs/{id}/photo.jpg'
-        if st.get('art') and st.get('photo'):
-            self.preview(id)
-        else:
-            missing = 'photo (the model wearing it)' if st.get('art') else 'artwork (white background)'
-            self.say(f"Got the {'artwork' if kind == 'art' else 'photo'} for <b>{esc(idea['name'])}</b>. Now send the {missing}.")
+
+    def import_launch(self):
+        """Designs made before the bot: launch-<id>-art.jpg and launch-<id>-photo.jpg at the top of the repo.
+        Each one is turned into a post and sent for Yes/No, then the dropped files are removed."""
+        if not self.st['owner']:
+            return
+        for idea in self.ideas:
+            id = idea['id']
+            art, photo = ROOT / f'launch-{id}-art.jpg', ROOT / f'launch-{id}-photo.jpg'
+            if not (art.exists() and photo.exists()):
+                continue
+            if self.info(id).get('status') in ('made', 'new', 'sent'):
+                self.store(id, media.open_image(art.read_bytes()), 'art')
+                self.store(id, media.open_image(photo.read_bytes()), 'photo')
+                self.preview(id)
+            art.unlink()
+            photo.unlink()
+
+    def launching(self):
+        """True during the launch weeks, when the page posts every day."""
+        until = self.brand.get('dailyUntil', '')
+        return bool(until) and now().date().isoformat() <= until
 
     def preview(self, id):
         idea, st = self.by_id[id], self.info(id)
@@ -441,7 +469,7 @@ class Bot:
             return
         self.st['lastWeekly'] = week_id(t)
         waiting = [id for id, v in self.st['ideas'].items() if v.get('status') in ('sent', 'ready')]
-        if len(waiting) >= 3:
+        if len(waiting) >= 3 and not self.launching():
             names = ', '.join(self.by_id[id]['name'] for id in waiting)
             self.say(f'Sunday reminder: these designs are still waiting for you: <b>{esc(names)}</b>.')
             return
@@ -517,6 +545,7 @@ class Bot:
                 if got:
                     last_msg = time.time()
                 if rounds == 0:
+                    self.safely(self.import_launch)
                     self.safely(self.weekly)
                     self.safely(self.post_due)
                 save('state.json', self.st)
