@@ -1,5 +1,5 @@
 {
-  "offset": 668385144,
+  "offset": 668385162,
   "owner": 5793864327,
   "ideas": {
     "kabaddi": {
@@ -20,12 +20,9 @@
       "photo": "designs/sher-e-punjab/photo.jpg"
     },
     "gabru": {
-      "status": "ready",
+      "status": "sent",
       "msg": 9,
-      "sentAt": "2026-12-02T18:33:59.630202+05:30",
-      "art": "designs/gabru/art.jpg",
-      "slide": "designs/gabru/slide.jpg",
-      "photo": "designs/gabru/photo.jpg"
+      "sentAt": "2026-12-02T18:33:59.630202+05:30"
     },
     "mitti": {
       "status": "ready",
