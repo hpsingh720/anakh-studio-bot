@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Anakh Studio bot.
 
-Runs every few minutes on GitHub Actions. Each run it:
+Runs on GitHub Actions, started every few minutes. Each run it:
   1. reads new Telegram messages and button taps,
   2. sends this week's design ideas on Sunday,
   3. posts one due design to Instagram.
+While you're using it, a run stays awake for a few minutes and answers in seconds.
 Everything it remembers lives in state.json.
 All files sit at the top of the repo (no folders), except the workflow file.
 """
@@ -12,6 +13,7 @@ import datetime as dt
 import json
 import os
 import pathlib
+import subprocess
 import tempfile
 import time
 import traceback
@@ -43,6 +45,14 @@ IG_HOST = env('IG_API_HOST') or ('graph.facebook.com' if IG_TOKEN.startswith('EA
 IG_V = env('IG_API_VERSION', 'v25.0')
 REPO = env('GITHUB_REPOSITORY')
 BRANCH = env('GITHUB_REF_NAME', 'main')
+IN_ACTIONS = env('GITHUB_ACTIONS') == 'true'
+
+# Staying awake: after you send a message or tap a button, the run keeps listening
+# so the next reply comes in seconds. GitHub stops a run at 10 minutes, so it ends well before.
+STAY_AWAKE = IN_ACTIONS
+AWAKE_AFTER_MSG = 5 * 60   # keep listening this long after your last message or tap
+AWAKE_MAX = 6 * 60         # never run longer than this
+POLL = 20                  # seconds Telegram waits for a new message in one call
 
 
 class ApiError(Exception):
@@ -105,6 +115,36 @@ def ig(method, path, **params):
     if isinstance(res, dict) and res.get('error'):
         raise ApiError(f"Instagram: {res['error'].get('message')}")
     return res
+
+
+# ---------------------------------------------------------------- git
+
+def git(*args):
+    return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True)
+
+
+def git_pull():
+    """Start from the newest saved state. A run can be queued before the last one saved."""
+    if IN_ACTIONS:
+        r = git('pull', '--rebase', '-q')
+        if r.returncode:
+            print('git pull:', r.stderr.strip())
+
+
+def git_save():
+    """Save state and new designs to GitHub now, so Instagram can fetch the images."""
+    if not IN_ACTIONS:
+        return
+    git('add', '-A')
+    if git('diff', '--cached', '--quiet').returncode == 0:
+        return
+    git('-c', 'user.name=anakh-bot', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com',
+        'commit', '-qm', 'bot: update')
+    for _ in range(3):
+        if git('push', '-q').returncode == 0:
+            return
+        git('pull', '--rebase', '-q')
+    print('git push failed')
 
 
 # ---------------------------------------------------------------- state
@@ -284,7 +324,12 @@ class Bot:
     def on_button(self, cb):
         action, _, id = (cb.get('data') or '').partition(':')
         msg = cb.get('message') or {}
-        tg('answerCallbackQuery', callback_query_id=cb['id'])
+        try:
+            # Telegram only takes this answer within seconds of the tap.
+            # A tap read later is still handled; we just skip the answer.
+            tg('answerCallbackQuery', callback_query_id=cb['id'])
+        except ApiError:
+            pass
         if id not in self.by_id:
             return
         st, name = self.info(id), esc(self.by_id[id]['name'])
@@ -341,8 +386,8 @@ class Bot:
         out.unlink(missing_ok=True)
 
     # ---- updates loop
-    def handle_updates(self):
-        updates = tg('getUpdates', offset=self.st['offset'], timeout=0,
+    def handle_updates(self, wait=0):
+        updates = tg('getUpdates', offset=self.st['offset'], timeout=wait,
                      allowed_updates=['message', 'callback_query'])
         for u in updates:
             self.st['offset'] = u['update_id'] + 1
@@ -354,6 +399,7 @@ class Bot:
                     self.say(f'⚠️ Something went wrong: <code>{esc(str(e)[:300])}</code>')
                 except Exception:
                     pass
+        return len(updates)
 
     def handle(self, u):
         if 'callback_query' in u:
@@ -464,16 +510,39 @@ class Bot:
     def run(self):
         if not TOKEN:
             raise SystemExit('TELEGRAM_BOT_TOKEN is missing.')
+        start, last_msg, rounds = time.time(), None, 0
         try:
-            for step in (self.handle_updates, self.weekly, self.post_due):
-                try:
-                    step()
-                except Exception:
-                    # a network hiccup shouldn't fail the whole run; the next run tries again
-                    traceback.print_exc()
+            while True:
+                got = self.safely(self.handle_updates, POLL if rounds else 0) or 0
+                if got:
+                    last_msg = time.time()
+                if rounds == 0:
+                    self.safely(self.weekly)
+                    self.safely(self.post_due)
+                save('state.json', self.st)
+                self.safely(git_save)
+                rounds += 1
+                if not STAY_AWAKE:
+                    break
+                t = time.time()
+                if t - start > AWAKE_MAX:
+                    break
+                if last_msg is None and rounds >= 2:
+                    break  # nobody around: listened once, stop
+                if last_msg is not None and t - last_msg > AWAKE_AFTER_MSG:
+                    break
         finally:
             save('state.json', self.st)
 
+    @staticmethod
+    def safely(step, *args):
+        # a network hiccup shouldn't stop the run; the next round or run tries again
+        try:
+            return step(*args)
+        except Exception:
+            traceback.print_exc()
+
 
 if __name__ == '__main__':
+    git_pull()
     Bot().run()
