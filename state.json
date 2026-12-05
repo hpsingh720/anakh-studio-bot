@@ -1,5 +1,5 @@
 {
-  "offset": 668385163,
+  "offset": 668385164,
   "owner": 5793864327,
   "ideas": {
     "kabaddi": {
@@ -27,12 +27,14 @@
       "sentAt": "2026-12-02T18:33:59.630202+05:30"
     },
     "mitti": {
-      "status": "ready",
+      "status": "approved",
       "msg": 10,
       "sentAt": "2026-12-02T18:34:00.279878+05:30",
       "art": "designs/mitti/art.jpg",
       "slide": "designs/mitti/slide.jpg",
-      "photo": "designs/mitti/photo.jpg"
+      "photo": "designs/mitti/photo.jpg",
+      "slot": "2026-12-10T19:30:00+05:30",
+      "approvedAt": "2026-12-06T01:47:21.563446+05:30"
     },
     "pardes": {
       "status": "new"
