@@ -3,13 +3,22 @@
   "owner": 5793864327,
   "ideas": {
     "kabaddi": {
-      "status": "made"
+      "status": "ready",
+      "art": "designs/kabaddi/art.jpg",
+      "slide": "designs/kabaddi/slide.jpg",
+      "photo": "designs/kabaddi/photo.jpg"
     },
     "punjab-horsepower": {
-      "status": "made"
+      "status": "ready",
+      "art": "designs/punjab-horsepower/art.jpg",
+      "slide": "designs/punjab-horsepower/slide.jpg",
+      "photo": "designs/punjab-horsepower/photo.jpg"
     },
     "gatka": {
-      "status": "made"
+      "status": "ready",
+      "art": "designs/gatka/art.jpg",
+      "slide": "designs/gatka/slide.jpg",
+      "photo": "designs/gatka/photo.jpg"
     },
     "sher-e-punjab": {
       "status": "approved",
