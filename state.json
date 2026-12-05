@@ -1,5 +1,5 @@
 {
-  "offset": 668385164,
+  "offset": 668385180,
   "owner": 5793864327,
   "ideas": {
     "kabaddi": {
@@ -15,10 +15,12 @@
       "photo": "designs/punjab-horsepower/photo.jpg"
     },
     "gatka": {
-      "status": "ready",
+      "status": "approved",
       "art": "designs/gatka/art.jpg",
       "slide": "designs/gatka/slide.jpg",
-      "photo": "designs/gatka/photo.jpg"
+      "photo": "designs/gatka/photo.jpg",
+      "slot": "2026-12-06T19:30:00+05:30",
+      "approvedAt": "2026-12-06T02:01:05.615252+05:30"
     },
     "sher-e-punjab": {
       "status": "approved",
