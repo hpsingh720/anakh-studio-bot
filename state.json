@@ -1,9 +1,9 @@
 {
-  "offset": 668385180,
+  "offset": 668385181,
   "owner": 5793864327,
   "ideas": {
     "kabaddi": {
-      "status": "ready",
+      "status": "skipped",
       "art": "designs/kabaddi/art.jpg",
       "slide": "designs/kabaddi/slide.jpg",
       "photo": "designs/kabaddi/photo.jpg"
