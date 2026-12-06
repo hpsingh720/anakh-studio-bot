@@ -51,13 +51,19 @@
       "approvedAt": "2026-12-06T01:47:21.563446+05:30"
     },
     "pardes": {
-      "status": "new"
+      "status": "sent",
+      "msg": 61,
+      "sentAt": "2026-12-06T10:01:09.962486+05:30"
     },
     "sher": {
-      "status": "new"
+      "status": "sent",
+      "msg": 62,
+      "sentAt": "2026-12-06T10:01:10.451050+05:30"
     },
     "dhol": {
-      "status": "new"
+      "status": "sent",
+      "msg": 63,
+      "sentAt": "2026-12-06T10:01:10.954848+05:30"
     },
     "mutiyaar": {
       "status": "new"
@@ -105,6 +111,6 @@
       "status": "new"
     }
   },
-  "lastWeekly": "2026-W49",
+  "lastWeekly": "2026-W50",
   "notes": {}
 }
