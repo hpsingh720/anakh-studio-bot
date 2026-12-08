@@ -44,14 +44,17 @@
       "sentAt": "2026-12-02T18:33:59.630202+05:30"
     },
     "mitti": {
-      "status": "approved",
+      "status": "posted",
       "msg": 10,
       "sentAt": "2026-12-02T18:34:00.279878+05:30",
       "art": "designs/mitti/art.jpg",
       "slide": "designs/mitti/slide.jpg",
       "photo": "designs/mitti/photo.jpg",
       "slot": "2026-12-08T19:30:00+05:30",
-      "approvedAt": "2026-12-06T01:47:21.563446+05:30"
+      "approvedAt": "2026-12-06T01:47:21.563446+05:30",
+      "mediaId": "18095627234242616",
+      "permalink": "https://www.instagram.com/p/DgsK9ZsDnBO/",
+      "postedAt": "2026-12-08T19:31:51.507526+05:30"
     },
     "pardes": {
       "status": "sent",
