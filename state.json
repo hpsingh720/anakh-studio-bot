@@ -72,13 +72,19 @@
       "sentAt": "2026-12-06T10:01:10.954848+05:30"
     },
     "mutiyaar": {
-      "status": "new"
+      "status": "sent",
+      "msg": 68,
+      "sentAt": "2026-12-13T10:01:11.093362+05:30"
     },
     "pehlwan": {
-      "status": "new"
+      "status": "sent",
+      "msg": 69,
+      "sentAt": "2026-12-13T10:01:11.583967+05:30"
     },
     "pagg": {
-      "status": "new"
+      "status": "sent",
+      "msg": 70,
+      "sentAt": "2026-12-13T10:01:12.090554+05:30"
     },
     "trucker": {
       "status": "new"
@@ -117,7 +123,7 @@
       "status": "new"
     }
   },
-  "lastWeekly": "2026-W50",
+  "lastWeekly": "2026-W51",
   "notes": {},
   "lastReel": "2026-12-09",
   "lastReelSet": [
