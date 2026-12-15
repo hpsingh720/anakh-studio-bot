@@ -1,5 +1,5 @@
 {
-  "offset": 668385183,
+  "offset": 668385185,
   "owner": 5793864327,
   "ideas": {
     "kabaddi": {
@@ -82,9 +82,12 @@
       "sentAt": "2026-12-13T10:01:11.583967+05:30"
     },
     "pagg": {
-      "status": "sent",
+      "status": "ready",
       "msg": 70,
-      "sentAt": "2026-12-13T10:01:12.090554+05:30"
+      "sentAt": "2026-12-13T10:01:12.090554+05:30",
+      "photo": "designs/pagg/photo.jpg",
+      "art": "designs/pagg/art.jpg",
+      "slide": "designs/pagg/slide.jpg"
     },
     "trucker": {
       "status": "new"
