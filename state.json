@@ -82,14 +82,17 @@
       "sentAt": "2026-12-13T10:01:11.583967+05:30"
     },
     "pagg": {
-      "status": "approved",
+      "status": "posted",
       "msg": 70,
       "sentAt": "2026-12-13T10:01:12.090554+05:30",
       "photo": "designs/pagg/photo.jpg",
       "art": "designs/pagg/art.jpg",
       "slide": "designs/pagg/slide.jpg",
       "slot": "2026-12-15T19:30:00+05:30",
-      "approvedAt": "2026-12-15T16:55:52.283636+05:30"
+      "approvedAt": "2026-12-15T16:55:52.283636+05:30",
+      "mediaId": "18118895660612893",
+      "permalink": "https://www.instagram.com/p/Dg-Mh6JoTus/",
+      "postedAt": "2026-12-15T19:31:55.971306+05:30"
     },
     "trucker": {
       "status": "new"
