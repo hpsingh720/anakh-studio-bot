@@ -95,13 +95,19 @@
       "postedAt": "2026-12-15T19:31:55.971306+05:30"
     },
     "trucker": {
-      "status": "new"
+      "status": "sent",
+      "msg": 84,
+      "sentAt": "2026-12-20T10:01:22.037002+05:30"
     },
     "bhangra": {
-      "status": "new"
+      "status": "sent",
+      "msg": 85,
+      "sentAt": "2026-12-20T10:01:22.651218+05:30"
     },
     "kanak": {
-      "status": "new"
+      "status": "sent",
+      "msg": 86,
+      "sentAt": "2026-12-20T10:01:23.250872+05:30"
     },
     "tanga": {
       "status": "new"
@@ -131,7 +137,7 @@
       "status": "new"
     }
   },
-  "lastWeekly": "2026-W51",
+  "lastWeekly": "2026-W52",
   "notes": {},
   "lastReel": "2026-12-16",
   "lastReelSet": [
